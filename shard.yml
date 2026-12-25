@@ -1,0 +1,10 @@
+name: ara4164
+version: 0.1.0
+authors:
+  - allyxzs
+description: "Positive Training Guide — Interactive guide to positive training with educational guidance, myths vs facts and FAQs (ARA 4164, Crystal, local-first, EN/PT/ES)"
+license: MIT
+crystal: ">= 1.10.0"
+targets:
+  ara4164:
+    main: src/main.cr
